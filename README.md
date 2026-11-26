@@ -251,9 +251,3 @@ SEAT_LOCK_MINUTES=10
 MIT License - see [LICENSE](LICENSE) for details.
 
 ---
-
-## 👥 Authors
-
-CinePilot AI Team
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
